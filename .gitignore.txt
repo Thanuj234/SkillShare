@@ -1,0 +1,41 @@
+# Java and Maven
+**/target/
+*.class
+*.log
+
+# Spring Tool Suite and Eclipse
+**/.settings/
+**/.classpath
+**/.project
+.metadata/
+**/.factorypath
+**/.springBeans
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# React and Node.js
+**/node_modules/
+**/dist/
+**/build/
+**/coverage/
+
+# Environment variables and secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Local Spring Boot configuration
+**/application-local.properties
+**/application-local.yml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Uploaded files
+**/uploads/
